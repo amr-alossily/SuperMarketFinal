@@ -7,7 +7,7 @@ I built this project while learning Android with Java and XML (RecyclerView, Ada
 
 ## App Flow
 
-SignUp → Login → Products → Transactions → Transaction Details
+SignUp -> Login -> Products -> Transactions -> Transaction Details
 
 ## Screens
 
@@ -27,7 +27,7 @@ All products, transactions and transaction lines live in one class, `DataSource`
 - **Benefit:** If I move the data to Firebase or a local database later, I only change `DataSource`, not the screens.
 
 ### 2. Totals are calculated, not hardcoded
-- `calculateLineTotal(detail)` = price × quantity + tax − discount
+- `calculateLineTotal(detail)` = price * quantity + tax - discount
 - `calculateNetTotal(transId)`, `calculateTax(transId)` and `calculateDiscount(transId)` add up the lines of one transaction.
 - **Why:** A hardcoded total can be wrong and doesn't match the lines. If a quantity changes, every total updates automatically.
 
@@ -50,7 +50,7 @@ Every `TransactionDetail` stores the `transId` of the transaction it belongs to 
 
 ## Tech
 
-Java · XML layouts · RecyclerView · Adapter & ViewHolder · Intents & `putExtra` · Firebase Authentication · Material components
+Java, XML layouts, RecyclerView, Adapter & ViewHolder, Intents & `putExtra`, Firebase Authentication, Material components
 
 ## Run it
 
